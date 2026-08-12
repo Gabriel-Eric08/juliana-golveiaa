@@ -5,18 +5,22 @@ export const site = {
   // Nome ajustado para "Gouveia" com base na grafia que aparece nas fotos
   // enviadas (banner de formatura da UNINASSAU). Confirmar com a candidata.
   candidateName: 'Juliana Gouveia',
-  role: '[SUBSTITUIR — cargo pretendido, ex: Deputada Estadual]',
+  // Confirmado via Instagram/Linktree oficiais (@julianagouveia.mulher): "Pré-candidata a
+  // Deputada Federal por Pernambuco". Ajustar para "Deputada Federal" sem "Pré-" quando a
+  // candidatura for oficializada/registrada.
+  role: 'Pré-candidata a Deputada Federal',
   party: '[SUBSTITUIR — partido/coligação]',
   candidateNumber: '[SUBSTITUIR — número do candidato]',
-  region: '[SUBSTITUIR — cidade/estado]',
+  region: 'Pernambuco',
   slogan: '[SUBSTITUIR — slogan de campanha]',
   email: 'contato@[substituir].com.br',
   whatsapp: '[SUBSTITUIR — link wa.me]',
   socials: {
-    instagram: '[SUBSTITUIR]',
+    instagram: 'https://www.instagram.com/julianagouveia.mulher/',
     facebook: '[SUBSTITUIR]',
     tiktok: '[SUBSTITUIR]',
     x: '[SUBSTITUIR]',
+    youtube: 'https://www.youtube.com/@julianagouveia.mulher',
   },
   legalDisclaimer:
     '[SUBSTITUIR — texto de responsabilidade eleitoral exigido por lei, fornecido pelo comitê jurídico da campanha]',

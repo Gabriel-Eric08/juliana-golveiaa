@@ -4,7 +4,7 @@ import { useSeo } from '../lib/seo'
 import { PageHero } from '../components/sections/PageHero'
 import { Container } from '../components/ui/Container'
 import { Button } from '../components/ui/Button'
-import { InstagramIcon, FacebookIcon } from '../components/ui/SocialIcons'
+import { InstagramIcon, FacebookIcon, YoutubeIcon } from '../components/ui/SocialIcons'
 import { site } from '../content/site'
 
 export default function Contato() {
@@ -47,6 +47,13 @@ export default function Contato() {
                 className="text-brand-700 hover:text-brand-800"
               >
                 <FacebookIcon size={22} />
+              </a>
+              <a
+                href={site.socials.youtube}
+                aria-label="YouTube"
+                className="text-brand-700 hover:text-brand-800"
+              >
+                <YoutubeIcon size={22} />
               </a>
             </div>
           </div>

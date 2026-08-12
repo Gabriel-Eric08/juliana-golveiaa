@@ -1,6 +1,6 @@
 import { Mail } from 'lucide-react'
 import { Container } from '../ui/Container'
-import { InstagramIcon, FacebookIcon } from '../ui/SocialIcons'
+import { InstagramIcon, FacebookIcon, YoutubeIcon } from '../ui/SocialIcons'
 import { navigation, site } from '../../content/site'
 
 export function Footer() {
@@ -38,6 +38,9 @@ export function Footer() {
             </a>
             <a href={site.socials.facebook} aria-label="Facebook" className="text-brand-100 hover:text-white">
               <FacebookIcon size={20} />
+            </a>
+            <a href={site.socials.youtube} aria-label="YouTube" className="text-brand-100 hover:text-white">
+              <YoutubeIcon size={20} />
             </a>
           </div>
         </div>
