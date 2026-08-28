@@ -31,7 +31,7 @@ export interface NewsItem {
   date: string // ISO 8601
   title: string
   excerpt: string
-  source: string
+  source?: string
   images?: string[]
   galleries?: NewsGallery[]
   url?: string
@@ -44,7 +44,6 @@ export const news: NewsItem[] = [
     title: '184 veículos entregues aos Organismos de Política para Mulheres',
     excerpt:
       'Juliana Gouveia participou da entrega de 184 veículos aos Organismos Municipais de Políticas para as Mulheres em 183 municípios pernambucanos e no Distrito de Fernando de Noronha, fortalecendo a rede de proteção às mulheres em todo o estado.',
-    source: '[SUBSTITUIR — veículo]',
     images: [
       veiculosFrotaPalacio,
       veiculosJulianaDiscurso,
@@ -59,7 +58,6 @@ export const news: NewsItem[] = [
     title: 'Programa Mães na Creche chega a 70 municípios de Pernambuco',
     excerpt:
       'Juliana Gouveia participou da assinatura do convênio com o CRM e do lançamento da Casa Passagem, marcos da expansão do Mães na Creche, que já garante vaga em creche para filhos de mães em 70 municípios pernambucanos.',
-    source: '[SUBSTITUIR — veículo]',
     galleries: [
       {
         label: 'Assinatura do Convênio · 01/08',
@@ -77,7 +75,6 @@ export const news: NewsItem[] = [
     title: '1º Circuito Pernambucano de Corrida e Caminhada para Mulheres',
     excerpt:
       'Juliana Gouveia participou das duas edições do circuito, realizadas em Nazaré da Mata (07/12) e em Palmares (21/12), incentivando a prática esportiva e o protagonismo das mulheres pernambucanas.',
-    source: '[SUBSTITUIR — veículo]',
     galleries: [
       { label: 'Nazaré da Mata · 07/12', images: [nazareComemoracao, nazarePainel] },
       { label: 'Palmares · 21/12', images: [palmaresArcoLargada, palmaresArcoBaloes] },

@@ -87,7 +87,8 @@ export function NewsCard({ item, titleAs = 'h3' }: NewsCardProps) {
         <div className="aspect-[3/2] w-full rounded-lg bg-brand-100" aria-hidden="true" />
       )}
       <span className="text-xs font-semibold uppercase tracking-wide text-brand-700">
-        {item.source} · {dateFormatter.format(new Date(item.date))}
+        {item.source && `${item.source} · `}
+        {dateFormatter.format(new Date(item.date))}
       </span>
       <Title className="text-lg font-semibold text-ink-900">{item.title}</Title>
       <p className="text-sm text-ink-600">{item.excerpt}</p>
