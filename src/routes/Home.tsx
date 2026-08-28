@@ -3,7 +3,6 @@ import { site } from '../content/site'
 import { Hero } from '../components/sections/Hero'
 import { AboutPreview } from '../components/sections/AboutPreview'
 import { StatsBlock } from '../components/sections/StatsBlock'
-import { ProposalsPreview } from '../components/sections/ProposalsPreview'
 import { AgendaPreview } from '../components/sections/AgendaPreview'
 import { NewsPreview } from '../components/sections/NewsPreview'
 import { VideosPreview } from '../components/sections/VideosPreview'
@@ -20,7 +19,6 @@ export default function Home() {
       <Hero />
       <AboutPreview />
       <StatsBlock />
-      <ProposalsPreview />
       <AgendaPreview />
       <NewsPreview />
       <VideosPreview />

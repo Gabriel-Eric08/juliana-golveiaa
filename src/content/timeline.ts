@@ -1,33 +1,25 @@
-// Agenda de eventos — conteúdo placeholder. Substituir por eventos reais da campanha.
+// Agenda de eventos.
+
+import sextouComMainha from '../assets/agenda/sextou-com-mainha-jardim-monte-verde.webp'
 
 export interface EventItem {
   id: string
   date: string // ISO 8601
+  time?: string
   title: string
   location: string
   description: string
+  image?: string
 }
 
 export const events: EventItem[] = [
   {
-    id: 'evento-1',
-    date: '2026-08-10',
-    title: 'Lorem ipsum dolor sit amet',
-    location: '[SUBSTITUIR — local, cidade]',
-    description: 'Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.',
-  },
-  {
-    id: 'evento-2',
-    date: '2026-08-17',
-    title: 'Ut enim ad minim veniam',
-    location: '[SUBSTITUIR — local, cidade]',
-    description: 'Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.',
-  },
-  {
-    id: 'evento-3',
-    date: '2026-08-24',
-    title: 'Duis aute irure dolor',
-    location: '[SUBSTITUIR — local, cidade]',
-    description: 'In reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla.',
+    id: 'sextou-com-mainha-jardim-monte-verde',
+    date: '2026-08-28',
+    time: '16h',
+    title: 'Sextou com Mainha — Porta a Porta',
+    location: 'Jardim Monte Verde — Av. Chapada do Araripe (Suvaco), Jaboatão dos Guararapes',
+    description: 'Ação porta a porta com Juliana Gouveia pelo Jardim Monte Verde.',
+    image: sextouComMainha,
   },
 ]

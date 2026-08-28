@@ -17,7 +17,15 @@ export default function Contato() {
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    // TODO: integrar com serviço de formulário (Formspree/Web3Forms) — ver .claude/arch.md §1
+    const form = new FormData(event.currentTarget)
+    const nome = form.get('nome') as string
+    const email = form.get('email') as string
+    const mensagem = form.get('mensagem') as string
+
+    const subject = `Contato pelo site — ${nome}`
+    const body = `Nome: ${nome}\nE-mail: ${email}\n\nMensagem:\n${mensagem}`
+    window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+
     setSubmitted(true)
   }
 
@@ -60,7 +68,7 @@ export default function Contato() {
 
           {submitted ? (
             <p role="status" className="rounded-xl bg-brand-50 p-6 text-lg font-medium text-brand-800">
-              Mensagem enviada! Em breve retornaremos o contato.
+              Abrimos seu aplicativo de e-mail com a mensagem pronta — é só clicar em enviar!
             </p>
           ) : (
             <form onSubmit={handleSubmit} className="flex flex-col gap-4" noValidate>

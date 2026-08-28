@@ -28,10 +28,17 @@ interface ButtonAsButton
 
 interface ButtonAsLink extends CommonProps {
   to: string
+  href?: undefined
   onClick?: () => void
 }
 
-type ButtonProps = ButtonAsButton | ButtonAsLink
+interface ButtonAsExternalLink extends CommonProps {
+  href: string
+  to?: undefined
+  onClick?: () => void
+}
+
+type ButtonProps = ButtonAsButton | ButtonAsLink | ButtonAsExternalLink
 
 export function Button({ variant = 'primary', className = '', children, ...props }: ButtonProps) {
   const classes = `${baseClasses} ${variantClasses[variant]} ${className}`
@@ -41,6 +48,14 @@ export function Button({ variant = 'primary', className = '', children, ...props
       <Link to={props.to} className={classes} onClick={props.onClick}>
         {children}
       </Link>
+    )
+  }
+
+  if ('href' in props && props.href) {
+    return (
+      <a href={props.href} target="_blank" rel="noopener noreferrer" className={classes} onClick={props.onClick}>
+        {children}
+      </a>
     )
   }
 

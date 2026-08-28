@@ -51,6 +51,7 @@ export function Footer() {
           <p>
             Número: {site.candidateNumber} · {site.party}
           </p>
+          <p>CNPJ Candidata: {site.coalitionCnpj}</p>
           <p>{site.legalDisclaimer}</p>
           <p>&copy; {new Date().getFullYear()} {site.candidateName}. Todos os direitos reservados.</p>
         </Container>

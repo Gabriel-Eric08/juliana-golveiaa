@@ -33,7 +33,7 @@ export function Header() {
 
         <div className="hidden lg:block">
           <Button to="/contato" variant="primary">
-            Seja voluntário
+            Entrar em contato
           </Button>
         </div>
 
@@ -66,7 +66,7 @@ export function Header() {
               </NavLink>
             ))}
             <Button to="/contato" variant="primary" className="mt-3" onClick={() => setOpen(false)}>
-              Seja voluntário
+              Entrar em contato
             </Button>
           </Container>
         </div>

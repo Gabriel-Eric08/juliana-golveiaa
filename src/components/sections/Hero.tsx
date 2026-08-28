@@ -22,10 +22,10 @@ export function Hero() {
           <p className="max-w-prose text-lg text-ink-600">{site.slogan}</p>
           <div className="flex flex-wrap gap-4">
             <Button to="/contato" variant="primary">
-              Seja voluntário
+              Entrar em contato
             </Button>
-            <Button to="/propostas" variant="secondary">
-              Conheça as propostas
+            <Button to="/noticias" variant="secondary">
+              Entregas
             </Button>
           </div>
         </Reveal>

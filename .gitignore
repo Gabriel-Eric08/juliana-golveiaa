@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Fotos originais de eventos (arquivo local de trabalho, não vai pro site/repo)
+src/1_circuito/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
